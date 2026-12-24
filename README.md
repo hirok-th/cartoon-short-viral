@@ -2,7 +2,11 @@
 
 สกิลสำหรับ **Claude Code** และ **Codex** ทำการ์ตูนเล่าเรื่องแนวตั้ง 9:16 ตัวละคร 2D ในโลก 3D ตั้งแต่ไอเดียหนึ่งประโยคจนถึงไฟล์ MP4 1080×1920 มีเสียงพากย์ ปากขยับตามเสียง ซับ ดนตรี และเอฟเฟกต์ โดยหยุดให้คุณตรวจทุกขั้น
 
-![ภาพจากคลิปตัวอย่าง](examples/rail-broom/contact_sheet.jpg)
+## คลิปตัวอย่าง
+
+[![คลิปตัวอย่าง ไม้กวาดหน้ารถไฟ](examples/rail-broom/preview.gif)](https://github.com/hirok-th/cartoon-short-viral/raw/main/examples/rail-broom/film_th-TH_sub-th-TH.mp4)
+
+ภาพนี้ไม่มีเสียง กดที่ภาพหรือ **[ดาวน์โหลดคลิปเต็มพร้อมเสียง (MP4 1080×1920, 14.6 MB)](https://github.com/hirok-th/cartoon-short-viral/raw/main/examples/rail-broom/film_th-TH_sub-th-TH.mp4)**
 
 | ตัวอย่าง | มีอะไร |
 |---|---|
