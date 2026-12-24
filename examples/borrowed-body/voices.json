@@ -1,0 +1,15 @@
+{
+ "dara": {
+  "th-TH": {
+   "voice": "en-US-EmmaMultilingualNeural"
+  },
+  "en-US": {
+   "voice": "en-US-EmmaNeural"
+  }
+ },
+ "chai": {
+  "en-US": {
+   "voice": "en-US-AndrewNeural"
+  }
+ }
+}

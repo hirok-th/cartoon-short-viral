@@ -1,0 +1,25 @@
+{
+ "narrator": {
+  "th-TH": {
+   "provider": "elevenlabs",
+   "voice": "Vrq36tpCdncMhfG4OA3m",
+   "name": "Bump - Friendly Thai Storyteller",
+   "tempo": 1.08
+  }
+ },
+ "phloeng": {
+  "th-TH": {
+   "provider": "elevenlabs",
+   "voice": "sicANd5TI81O5vEUpbE9",
+   "name": "Dara - Handsome",
+   "tempo": 1.08
+  }
+ },
+ "din": {
+  "th-TH": {
+   "provider": "elevenlabs",
+   "voice": "xYmBpJREC3WfqEFpbPvO",
+   "name": "Songkran - Calm & Humble"
+  }
+ }
+}

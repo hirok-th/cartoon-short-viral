@@ -1,0 +1,33 @@
+{
+ "mek": {
+  "th-TH": {
+   "voice": "en-US-AvaMultilingualNeural",
+   "pitch": "+38Hz",
+   "rate": "+4%"
+  },
+  "en-US": {
+   "voice": "en-US-AnaNeural"
+  },
+  "km-KH": {
+   "pitch": "+28Hz"
+  }
+ },
+ "noi": {
+  "th-TH": {
+   "voice": "en-US-EmmaMultilingualNeural",
+   "pitch": "-6Hz",
+   "rate": "-6%"
+  }
+ },
+ "narrator": {
+  "th-TH": {
+   "voice": "th-TH-NiwatNeural"
+  },
+  "en-US": {
+   "voice": "en-US-AndrewNeural"
+  },
+  "km-KH": {
+   "voice": "km-KH-PisethNeural"
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "characters": [
+  {
+   "body_id": "kai",
+   "voice_id": "kai",
+   "name": "ชื่อที่คนดูเห็น",
+   "slot": "leo",
+   "voice_type": "male"
+  }
+ ],
+ "shots": [
+  {
+   "id": "hook",
+   "start": 0,
+   "end": 90,
+   "goal": "คำถามที่คนดูถาม",
+   "first": "ภาพแรก",
+   "last": "ภาพสุดท้าย",
+   "blocking": "ใครอยู่ตรงไหน มองใคร",
+   "camera": "ระยะ ความสูง fov การเคลื่อน",
+   "action": "เหตุที่ทำให้เกิดการกระทำ",
+   "acting": "ตา คิ้ว ปาก ท่าทาง",
+   "costume": "ชุดและของติดตัว",
+   "light": "แสงหลัก สีเงา",
+   "props": "มือและเท้าแตะอะไร",
+   "sound": "เสียงของสิ่งในภาพ",
+   "cut": "ตัดด้วยอะไร",
+   "pass_if": "ดูอย่างไรว่าผ่าน",
+   "clues": [
+    {
+     "id": "clue1",
+     "role": "plant"
+    }
+   ],
+   "state_in": {
+    "kai_hand": "ว่าง"
+   },
+   "state_out": {
+    "kai_hand": "ว่าง"
+   },
+   "board_at": [
+    1.5
+   ],
+   "mirror": false
+  }
+ ],
+ "lines": [
+  {
+   "id": "l1",
+   "shot": "hook",
+   "voice_id": "kai",
+   "body": "kai",
+   "rest": "line",
+   "start": 20,
+   "end": 80,
+   "sub_y": 0.7,
+   "text": {
+    "th-TH": {
+     "show": "ข้อความซับ | แบ่งวรรค",
+     "say": "ข้อความที่ให้เสียงอ่าน"
+    },
+    "en-US": "Subtitle | in chunks"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "synth": "rain",
+   "at": 0,
+   "seconds": 3,
+   "gain": -24
+  }
+ ]
+}
